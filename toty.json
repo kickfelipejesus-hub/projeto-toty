@@ -27,10 +27,23 @@
   {
    "id": "barclaysmen",
    "nome": "Barclaysmen",
-   "n": 760
+   "n": 1160
   }
  ],
  "dias": [
+  {
+   "dia": "2026-12-30",
+   "packs": [],
+   "tokens": [
+    {
+     "id": "barclaysmen",
+     "nome": "Barclaysmen",
+     "n": 400
+    }
+   ],
+   "n_packs": 0,
+   "n_jogadores": 0
+  },
   {
    "dia": "2026-12-29",
    "packs": [
@@ -81,5 +94,5 @@
  ],
  "n_packs": 2,
  "n_jogadores": 6,
- "n_tokens": 1125
+ "n_tokens": 1525
 }
