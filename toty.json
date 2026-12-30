@@ -1,0 +1,85 @@
+{
+ "minimo": 84,
+ "inicio": "2026-12-28",
+ "previsto": "2027-01-15",
+ "packs": [
+  {
+   "nome": "2x 85+",
+   "jog": 2,
+   "ovr": 85,
+   "qtd": 1,
+   "total": 2
+  },
+  {
+   "nome": "4x 84+",
+   "jog": 4,
+   "ovr": 84,
+   "qtd": 1,
+   "total": 4
+  }
+ ],
+ "tokens": [
+  {
+   "id": "wl",
+   "nome": "Weekend League",
+   "n": 365
+  },
+  {
+   "id": "barclaysmen",
+   "nome": "Barclaysmen",
+   "n": 760
+  }
+ ],
+ "dias": [
+  {
+   "dia": "2026-12-29",
+   "packs": [
+    {
+     "nome": "2x 85+",
+     "jog": 2,
+     "ovr": 85,
+     "qtd": 1,
+     "total": 2
+    }
+   ],
+   "tokens": [
+    {
+     "id": "barclaysmen",
+     "nome": "Barclaysmen",
+     "n": 100
+    }
+   ],
+   "n_packs": 1,
+   "n_jogadores": 2
+  },
+  {
+   "dia": "2026-12-28",
+   "packs": [
+    {
+     "nome": "4x 84+",
+     "jog": 4,
+     "ovr": 84,
+     "qtd": 1,
+     "total": 4
+    }
+   ],
+   "tokens": [
+    {
+     "id": "wl",
+     "nome": "Weekend League",
+     "n": 365
+    },
+    {
+     "id": "barclaysmen",
+     "nome": "Barclaysmen",
+     "n": 660
+    }
+   ],
+   "n_packs": 1,
+   "n_jogadores": 4
+  }
+ ],
+ "n_packs": 2,
+ "n_jogadores": 6,
+ "n_tokens": 1125
+}
