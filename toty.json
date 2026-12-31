@@ -14,8 +14,8 @@
    "nome": "4x 84+",
    "jog": 4,
    "ovr": 84,
-   "qtd": 2,
-   "total": 8
+   "qtd": 3,
+   "total": 12
   }
  ],
  "tokens": [
@@ -38,8 +38,8 @@
      "nome": "4x 84+",
      "jog": 4,
      "ovr": 84,
-     "qtd": 1,
-     "total": 4
+     "qtd": 2,
+     "total": 8
     }
    ],
    "tokens": [
@@ -49,8 +49,8 @@
      "n": 645
     }
    ],
-   "n_packs": 1,
-   "n_jogadores": 4
+   "n_packs": 2,
+   "n_jogadores": 8
   },
   {
    "dia": "2026-12-29",
@@ -100,7 +100,7 @@
    "n_jogadores": 4
   }
  ],
- "n_packs": 3,
- "n_jogadores": 10,
+ "n_packs": 4,
+ "n_jogadores": 14,
  "n_tokens": 1770
 }
